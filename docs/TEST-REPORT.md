@@ -15,4 +15,4 @@ Environment: local static server, Chromium (Playwright), axe-core 4.10.2.
 | External network requests while loading both pages | **None** (no fonts, analytics or CDNs) |
 | Internal links / assets | All resolve |
 | External links | EULA, Usage Guidelines, GitHub privacy docs: canonical URLs, could not be fetched from the build sandbox (network policy) — verify once after deployment. GitHub Issues link: 200 |
-| Page weight (first load, desktop) | ~11 KB background (WebP) + ~20 KB CSS + ~14 KB JS + ~20 KB HTML, uncompressed |
+| Page weight (first load, desktop) | ~11 KB background (WebP) + ~18 KB CSS + ~15 KB JS + ~17 KB HTML, uncompressed |
